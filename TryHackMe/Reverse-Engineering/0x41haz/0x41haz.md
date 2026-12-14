@@ -220,6 +220,7 @@ rather than modifying the original file.
 I then modified the `EI_DATA` field at offset `0x05`, changing its value from `0x02` (big-endian) to `0x01` (little-endian).
 
 I ran `readelf -h` again on the modified binary:
+
 ![xxd_command](images/binary_test.png)
 
 The output was now much more consistent with a valid ELF64 x86-64 binary.
